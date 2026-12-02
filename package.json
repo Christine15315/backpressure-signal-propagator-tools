@@ -1,0 +1,17 @@
+{
+  "name": "backpressure-signal-propagator-tools",
+  "version": "0.1.0",
+  "description": "Signals a readable source when its consumer can't keep up, using a boolean and callbacks.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
